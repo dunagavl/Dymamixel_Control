@@ -1,0 +1,33 @@
+{
+  "name": "ROBOTIS OpenRB-150",
+  "url": "https://emanual.robotis.com/docs/en/parts/controller/openrb-150/",
+  "vendor": "ROBOTIS",
+  "platform": "atmelsam",
+  "frameworks": ["arduino"],
+
+  "build": {
+    "core": "arduino",
+    "cpu": "cortex-m0plus",
+    "mcu": "samd21g18a",
+    "f_cpu": "48000000L",
+    "variant": "OpenRB-150",
+    "extra_flags": "-DARDUINO_ARCH_SAMD -D__SAMD21G18A__ -DARDUINO_SAMD_OPENRB150"
+  },
+
+  "upload": {
+    "maximum_size": 262144,
+    "maximum_ram_size": 32768,
+    "protocol": "sam-ba",
+    "use_1200bps_touch": true,
+    "require_upload_port": true,
+    "wait_for_upload_port": true
+  },
+
+  "debug": {
+    "svd_path": "samd21g18a.svd",
+    "openocd_target": "at91samdXX",
+    "jlink_device": "ATSAMD21G18"
+  },
+
+  "connectivity": ["usb"]
+}
